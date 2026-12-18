@@ -23,7 +23,7 @@ void ForwardKinematics( double q1, double q2, double q3, double q4, double q5, d
   E[0][3] = sin(q1+q2+q3+q4+q5)*(-1.0/1.0E+1)-cos(q1+q2+q3)*(4.9E+1/1.25E+2)+sin(q1+q2+q3+q4)/1.0E+1-cos(q1+q2)*(1.7E+1/4.0E+1);
   E[1][0] = sin(q1+q2+q3+q4+q5+q6);
   E[1][1] = cos(q1+q2+q3+q4+q5+q6);
-  E[1][3] = sin(q1+q2+q3)*(-4.9E+1/1.25E+2)-cos(q1+q2+q3+q4)/1.0E+1-sin(q1+q2)*(1.7E= cos(q5)*sin(q6)*1.0E-1;
+  E[1][3] = sin(q1+q2+q3)*(-4.9E+1/1.25E+2)-cos(q1+q2+q3+q4)/1.0E+1-sin(q1+q2)*(1.7E= cos(q5)*sin(q6)*1.0E-1);
   E[2][2] = 1.0;
   E[2][3] = 3.7E+1/1.25E+2;
   E[3][3] = 1.0;
